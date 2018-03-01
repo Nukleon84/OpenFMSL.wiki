@@ -7,8 +7,10 @@ In this example, you will learn the basics of setting up a simulation using Open
 4. Right click the new folder, select rename
 5. Click the text box and type in the name "WIKI"
 6. Right click the folder "WIKI", select "Add new script"
-7. Rename the script "#1 Heater"
-8. Double-click the script to edit the code. In SIDE, changes are only stored in the project when you press the SAVE button before closing the editor. At the moment there is no "dirty/unsaved changes" indicator yet that tells you that you must save your changes.
+7. Right-click the script and rename it to "#1 Heater"
+8. Double-click the script to edit the code. 
+
+> Remark: In SIDE, changes are only stored in the project when you press the SAVE button before closing the editor. At the moment there is no "dirty/unsaved changes" indicator yet that tells you that you must save your changes.
 
 ## Create a ThermodynamicSystem object
 
@@ -246,7 +248,7 @@ Mass Composition
 ```
 
 15. You are now finished with the tutorial. You have learned the following:
-* How to loada ThermodynamicSystem
+* How to load a ThermodynamicSystem
 * How to create a MaterialStream and parametrize it
 * How to create a Heater Unit
 * How to build up a flowsheet
