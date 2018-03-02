@@ -8,3 +8,4 @@ These tutorials use the Simple IDE provided by OpenFMSL to execute IronPython sc
 
 1. Overview
 2. [The first simulation: Flash calculations using the Heater model](https://github.com/Nukleon84/OpenFMSL/wiki/%231:--Heater-tutorial)
+3. [#3: Distillation Column]
