@@ -9,4 +9,4 @@ These tutorials use the Simple IDE provided by OpenFMSL to execute IronPython sc
 1. Overview
 2. [Tutorial #1: A simple Heater](https://github.com/Nukleon84/OpenFMSL/wiki/Tutorial-%231:--A-simple-heater)
 3. [Tutorial #2: Distillation Column](https://github.com/Nukleon84/OpenFMSL/wiki/Tutorial-%232:-Modelling-of-a-distillation-column)
-4. [Tutorial #3: Graphical Distillation Column](https://github.com/Nukleon84/OpenFMSL/wiki/Tutorial-%232:-Graphical-distillation-column)
+4. [Tutorial #3: Graphical Distillation Column](https://github.com/Nukleon84/OpenFMSL/wiki/Tutorial-%233:-Graphical-distillation-column)
