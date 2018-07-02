@@ -14,3 +14,4 @@ These tutorials use the Simple IDE provided by OpenFMSL to execute IronPython sc
 
 ## Design Diary: The long road towards a rate-based distillation model
 * [Part #1: Literature, infrastructure and a starting point](https://github.com/Nukleon84/OpenFMSL/wiki/Diary-RateBasedDistillation-Part1)
+* [Part #2: A working prototype and property data](https://github.com/Nukleon84/OpenFMSL/wiki/Diary-RateBasedDistillation-Part2)
